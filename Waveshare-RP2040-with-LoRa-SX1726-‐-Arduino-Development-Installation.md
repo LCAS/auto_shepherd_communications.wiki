@@ -2,7 +2,7 @@
 
 ## Ubuntu
 
-### Arduino IDE Install
+### Arduino IDE Install (ver. 2.3.5)
 1. go to [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
 2. select `Linux AppImage 64 bits (X86-64)`
 3. download appimage
