@@ -58,3 +58,5 @@ Wrote 209920 bytes to /media/james/RPI-RP2/NEW.UF2
 ```
 12. The serial monitor should now be outputting messages again
 
+#### the script doesnt currently work... i broke it yesterday... but its the same process
+
