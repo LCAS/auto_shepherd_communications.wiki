@@ -40,7 +40,7 @@
 5. If you open your file browser, you should now see a new USB drive named `RPI-RP2`
 6. In the Arduino IDE, you should now seethe Waveshare RP2040 One selected in the dropdown menu
 7. At this stage, the serial monitor should have a yellow box stating `Not Connected...`
-8. Paste the code from [auto_shepherd_communications/simple_script.ino](https://raw.githubusercontent.com/Iranaphor/auto_shepherd_communications/refs/heads/main/simple_script.ino?token=GHSAT0AAAAAAC5NUANAKN6M24LNCFKE3KCUZ7TXD2A) into the window
+8. Paste the code from [auto_shepherd_communications/simple_script.ino](https://raw.githubusercontent.com/Iranaphor/auto_shepherd_communications/refs/heads/main/simple_script.ino?token=GHSAT0AAAAAAC7P4CATK53FAKAX4G4TUM54Z7VNMNA) into the window
 9. Around line 19, add a unique device name to the script: 
 ```c
 String deviceID = "my_unique_device_name";
