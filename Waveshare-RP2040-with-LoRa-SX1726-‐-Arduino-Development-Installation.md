@@ -19,6 +19,9 @@
 12. if so, you may be required to install libfuse2
 13. run `sudo apt update && sudo apt install libfuse2`
 14. afterwards, try executing directly again
+15. agree to the lisence requirements and the ide will install
+16. once it has finished and opened properly, close the ide and terminal
+17. now right click the appimage on desktop and select "Run as a Program"
 
 ### Arduino IDE Setup -> [https://nwgat.ninja/rp2040-lora/](https://nwgat.ninja/rp2040-lora/)
 1. On the top bar, open `File > Preferences`
