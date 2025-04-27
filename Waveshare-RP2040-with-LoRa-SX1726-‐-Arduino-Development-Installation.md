@@ -5,8 +5,8 @@
 ### Arduino IDE Install (ver. 2.3.5)
 1. go to [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
 2. select `Linux AppImage 64 bits (X86-64)`
-3. download appimage
-4. right click on apppimage in filebrowser
+3. download appimage to desktop
+4. right click on appimage file
 5. select properties, go to the permissions tab
 6. enable `Allow this file to be run as executable`
 7. close the properties window and right click on the appimage
