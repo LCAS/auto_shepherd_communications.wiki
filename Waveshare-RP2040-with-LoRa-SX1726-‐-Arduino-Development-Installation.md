@@ -12,6 +12,14 @@
 7. close the properties window and right click on the appimage
 8. select "Run as a Program" or "Execute", whichever of the 2 appears
 
+### If nothing happens?
+9. open a terminal and cd to the desktop
+10. execute the appimage directly such like `./arduino-ide_...AppImage`
+11. you may see a message saying `dlopen(): error loading libfuse.so.2`
+12. if so, you may be required to install libfuse2
+13. run `sudo apt update && sudo apt install libfuse2`
+14. afterwards, try executing directly again
+
 ### Arduino IDE Setup -> [https://nwgat.ninja/rp2040-lora/](https://nwgat.ninja/rp2040-lora/)
 1. On the top bar, open `File > Preferences`
 2. Locate the `Additional boards manager URLs` box
