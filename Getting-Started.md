@@ -1,8 +1,5 @@
-# Setup and Installation
+# Arduino IDE Install (ver. 2.3.5)
 
-## Ubuntu
-
-### Arduino IDE Install (ver. 2.3.5)
 1. go to [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
 2. select `Linux AppImage 64 bits (X86-64)`
 3. download appimage to desktop
@@ -12,7 +9,8 @@
 7. close the properties window and right click on the appimage
 8. select "Run as a Program" or "Execute", whichever of the 2 appears
 
-### If nothing happens?
+# If nothing happens?
+
 9. open a terminal and cd to the desktop
 10. execute the appimage directly such like `./arduino-ide_...AppImage`
 11. you may see a message saying `dlopen(): error loading libfuse.so.2`
@@ -23,7 +21,9 @@
 16. once it has finished and opened properly, close the ide and terminal
 17. now right click the appimage on desktop and select "Run as a Program"
 
-### Arduino IDE Setup -> [https://nwgat.ninja/rp2040-lora/](https://nwgat.ninja/rp2040-lora/)
+# Arduino IDE Setup
+
+Following: [https://nwgat.ninja/rp2040-lora/](https://nwgat.ninja/rp2040-lora/)
 1. On the top bar, open `File > Preferences`
 2. Locate the `Additional boards manager URLs` box
 3. Paste this link into the box: [https://github.com/earlephilhower/arduino-pico/releases/download/4.1.1/package_rp2040_index.json](https://github.com/earlephilhower/arduino-pico/releases/download/4.1.1/package_rp2040_index.json?ref=nwgat.ninja)
