@@ -73,6 +73,8 @@ The Baa-ndwidth Team was tasked with establishing and encouraging data communica
 - **Packet Integrity**: Excellent due to forward error correction
 - **Range**: Excellent penetration, only lost connection twice in deep woods
 - **Connection Reliability**: Very good overall
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/70189656-0b5f-40f3-8f2f-c8ffc1a0dc1e" />
+
 
 **Key Limitations:**
 - **Duty Cycle Restrictions**: 1% duty cycle on public gateways in UK (36 seconds airtime per hour)
@@ -99,6 +101,9 @@ The Baa-ndwidth Team was tasked with establishing and encouraging data communica
 - **Encryption**: Supported
 - **Infrastructure**: No external Wi-Fi source or router required
 - **Setup Complexity**: Very simple
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a0fc80ce-6434-46fb-98a5-3d5ee35be1c2" />
+
 
 **Key Advantages:**
 - ✅ Minimal overhead and excellent latency due to simplified stack
