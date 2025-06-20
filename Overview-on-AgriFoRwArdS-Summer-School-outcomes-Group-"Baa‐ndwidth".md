@@ -44,6 +44,8 @@ The Baa-ndwidth Team was tasked with establishing and encouraging data communica
 - **Range Achieved**: 130 metres with minimal latency (PCB antenna)
 - **Potential Range**: Up to 300 metres with external antenna
 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a0fc80ce-6434-46fb-98a5-3d5ee35be1c2" />
+
 **Performance:**
 - ✅ Excellent for standard Wi-Fi applications
 - ✅ Good latency characteristics
@@ -101,8 +103,6 @@ The Baa-ndwidth Team was tasked with establishing and encouraging data communica
 - **Encryption**: Supported
 - **Infrastructure**: No external Wi-Fi source or router required
 - **Setup Complexity**: Very simple
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a0fc80ce-6434-46fb-98a5-3d5ee35be1c2" />
 
 
 **Key Advantages:**
