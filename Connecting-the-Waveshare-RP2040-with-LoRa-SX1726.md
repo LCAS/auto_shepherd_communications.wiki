@@ -1,12 +1,13 @@
 # Connecting to the Board
 
-1. Plug the board into the device and identify the dev address (likely ot be `/dev/ttyACM0`)
-2. On the top bar, click on the drop down menu
-3. Identify the connection with the same address, it may appear as: Unconfirmed board (/dev/ttyACM0)
-4. On the popup, select the Waveshare RP2040 One, and the appropriate Serial Port (USB)
-5. The dropdown menu should now appear with the dev as the correct device type
-6. At this point, you can open the serial monitor at `Tools > Serial Monitor`
-7. On the serial monitor, you should now be seeing messages appearing
+1. Make sure the ribon cable is connected with the blue cover up and the connectors down
+2. Plug the board into the device and identify the dev address (likely to be `/dev/ttyACM0`) using `ls /dev/tty*`
+3. On the top bar, click on the drop down menu
+4. Identify the connection with the same address, it may appear as: Unconfirmed board (/dev/ttyACM0)
+5. On the popup, select the Waveshare RP2040 One, and the appropriate Serial Port (USB)
+6. The dropdown menu should now appear with the dev as the correct device type
+7. At this point, you can open the serial monitor at `Tools > Serial Monitor`
+8. On the serial monitor, you should now be seeing messages appearing
 
 # Writing to the Board
 
